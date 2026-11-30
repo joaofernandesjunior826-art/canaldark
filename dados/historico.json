@@ -10116,5 +10116,28 @@
     "postar_em": "2026-11-30T19:30-03:00",
     "previa": true,
     "telegram": []
+  },
+  {
+    "id": "20261130-091313",
+    "tipo": "novo",
+    "status": "aguardando",
+    "historia": "O nascimento de Jesus",
+    "referencia": "Lucas 2:1-20",
+    "titulo": "O Humilde Nascimento do Salvador na Noite de Belém",
+    "descricao": "Descubra como o nascimento de Jesus Cristo aconteceu de forma humilde em Belém, anunciado por anjos aos pastores. Acompanhe essa emocionante história registrada em Lucas 2. #Shorts #Bíblia #NascimentoDeJesus #Jesus",
+    "tags": [
+      "nascimento de jesus",
+      "lucas 2",
+      "historia da biblia",
+      "natal biblico",
+      "jesus cristo",
+      "belem",
+      "anjo aos pastores"
+    ],
+    "data": "2026-11-30T09:17:55-03:00",
+    "duracao_seg": 63,
+    "postar_em": "2026-11-30T20:30-03:00",
+    "previa": true,
+    "telegram": []
   }
 ]
