@@ -2,15 +2,15 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-01T12:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-01T13:00-03:00"
     },
     {
       "tipo": "novo",
       "horario": "2026-12-01T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-01T16:00-03:00"
     }
   ],
   "falhas": {
@@ -19,18 +19,6 @@
     "quando": "2026-11-28T18:50:08-03:00"
   },
   "clipes_usados": [
-    "commons:179556961",
-    "commons:24350365",
-    "commons:61565341",
-    "commons:63029630",
-    "commons:63029645",
-    "commons:90906439",
-    "commons:99166994",
-    "pixabay:144597",
-    "pixabay:217848",
-    "pixabay:304330",
-    "pixabay:383541",
-    "pixabay:70969",
     "commons:11063072",
     "commons:164756026",
     "commons:1762140",
@@ -618,7 +606,19 @@
     "pixabay:198488",
     "pixabay:201766",
     "pixabay:23879",
-    "pixabay:286278"
+    "pixabay:286278",
+    "commons:170859077",
+    "commons:178365646",
+    "commons:201273548",
+    "commons:203152955",
+    "commons:37648997",
+    "commons:50456562",
+    "commons:62500786",
+    "commons:98280902",
+    "pixabay:177138",
+    "pixabay:283623",
+    "pixabay:284566",
+    "pixabay:92843"
   ],
   "config": {
     "gemini": true,
@@ -650,7 +650,7 @@
     "instagram_arroba": "@_clover.sd_"
   },
   "gemini_esgotado": {
-    "gemini-3.8-flash": "2026-11-30"
+    "gemini-3.8-flash": "2026-12-01"
   },
   "ultima_falha": {
     "estacao": "2 Roteiro",

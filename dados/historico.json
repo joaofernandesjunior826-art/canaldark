@@ -10300,5 +10300,28 @@
     "postar_em": "2026-12-01T11:00-03:00",
     "previa": true,
     "telegram": []
+  },
+  {
+    "id": "20261201-000256",
+    "tipo": "novo",
+    "status": "aguardando",
+    "historia": "A multiplicação dos pães e peixes",
+    "referencia": "João 6:1-14",
+    "titulo": "Como alimentar milhares com apenas cinco pães e dois peixes",
+    "descricao": "Veja como Jesus realizou um dos seus maiores milagres ao alimentar uma multidão faminta com um pequeno lanche. Baseado em João capítulo seis, versículos um a quatorze. #Shorts #Bíblia #Milagre #Jesus",
+    "tags": [
+      "milagre",
+      "paes e peixes",
+      "Joao seis",
+      "Jesus",
+      "multidao",
+      "biblia",
+      "historias da biblia"
+    ],
+    "data": "2026-12-01T00:08:24-03:00",
+    "duracao_seg": 74,
+    "postar_em": "2026-12-01T12:00-03:00",
+    "previa": true,
+    "telegram": []
   }
 ]
