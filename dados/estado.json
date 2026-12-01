@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-01T09:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-01T11:00-03:00"
     },
     {
@@ -27,18 +23,6 @@
     "quando": "2026-11-28T18:50:08-03:00"
   },
   "clipes_usados": [
-    "commons:10477491",
-    "commons:123899086",
-    "commons:145018821",
-    "commons:156979038",
-    "commons:167204568",
-    "commons:18803929",
-    "commons:21878897",
-    "commons:22006991",
-    "commons:24350036",
-    "pixabay:186195",
-    "pixabay:204006",
-    "pixabay:21531",
     "commons:120640704",
     "commons:140880453",
     "commons:199347754",
@@ -626,7 +610,19 @@
     "commons:76665480",
     "pixabay:4071",
     "pixabay:47551",
-    "pixabay:57647"
+    "pixabay:57647",
+    "commons:125242003",
+    "commons:182262853",
+    "commons:182311217",
+    "commons:196914469",
+    "commons:46853765",
+    "commons:7661302",
+    "commons:79703987",
+    "commons:81324872",
+    "commons:83550179",
+    "pixabay:22183",
+    "pixabay:312036",
+    "pixabay:365737"
   ],
   "config": {
     "gemini": true,
@@ -658,7 +654,7 @@
     "instagram_arroba": "@_clover.sd_"
   },
   "gemini_esgotado": {
-    "gemini-3.8-flash": "2026-11-27"
+    "gemini-3.8-flash": "2026-11-30"
   },
   "ultima_falha": {
     "estacao": "2 Roteiro",
