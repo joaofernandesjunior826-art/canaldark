@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-03T23:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-04T06:30-03:00"
     },
     {
@@ -14,9 +10,9 @@
     }
   ],
   "falhas": {
-    "data": "2026-11-28",
-    "n": 2,
-    "quando": "2026-11-28T18:50:08-03:00"
+    "data": "2026-12-03",
+    "n": 1,
+    "quando": "2026-12-03T17:14:57-03:00"
   },
   "clipes_usados": [
     "commons:10730502",
@@ -650,11 +646,12 @@
     "instagram_arroba": "@_clover.sd_"
   },
   "gemini_esgotado": {
-    "gemini-3.8-flash": "2026-12-02"
+    "gemini-3.8-flash": "2026-12-03",
+    "gemini-flash-latest": "2026-12-03"
   },
   "ultima_falha": {
     "estacao": "2 Roteiro",
-    "quando": "2026-11-28T18:50:08-03:00",
+    "quando": "2026-12-03T17:14:57-03:00",
     "tipo": "novo"
   }
 }
