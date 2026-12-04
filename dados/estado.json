@@ -2,11 +2,59 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-04T06:30-03:00"
+      "horario": "2026-12-04T08:00-03:00"
     },
     {
       "tipo": "novo",
-      "horario": "2026-12-04T08:00-03:00"
+      "horario": "2026-12-04T09:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T11:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T19:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T20:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T22:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-04T23:00-03:00"
     }
   ],
   "falhas": {
@@ -15,18 +63,6 @@
     "quando": "2026-12-03T17:14:57-03:00"
   },
   "clipes_usados": [
-    "commons:10730502",
-    "commons:129334770",
-    "commons:187030151",
-    "commons:22181919",
-    "commons:50554696",
-    "commons:81309430",
-    "pixabay:111281",
-    "pixabay:157134",
-    "pixabay:253436",
-    "pixabay:345776",
-    "pixabay:40797",
-    "pixabay:4315",
     "commons:142511901",
     "commons:187095923",
     "commons:199726871",
@@ -614,7 +650,19 @@
     "pixabay:276047",
     "pixabay:366940",
     "pixabay:389678",
-    "pixabay:42485"
+    "pixabay:42485",
+    "commons:110551933",
+    "commons:11826813",
+    "commons:156861878",
+    "commons:19370433",
+    "commons:62759863",
+    "commons:85408226",
+    "pixabay:167776",
+    "pixabay:199110",
+    "pixabay:278750",
+    "pixabay:304330",
+    "pixabay:31461",
+    "pixabay:315262"
   ],
   "config": {
     "gemini": true,
