@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-06T12:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-06T13:00-03:00"
     },
     {
@@ -19,18 +15,6 @@
     "quando": "2026-12-04T08:00:27-03:00"
   },
   "clipes_usados": [
-    "commons:123883582",
-    "commons:127610316",
-    "commons:129978088",
-    "commons:14639172",
-    "commons:149251139",
-    "commons:151392587",
-    "commons:154179",
-    "commons:168450328",
-    "commons:186209758",
-    "commons:61414746",
-    "commons:65627685",
-    "commons:90084923",
     "commons:101747894",
     "commons:110483489",
     "commons:15462847",
@@ -618,7 +602,19 @@
     "pixabay:122",
     "pixabay:214394",
     "pixabay:303348",
-    "pixabay:383541"
+    "pixabay:383541",
+    "commons:134361362",
+    "commons:18769231",
+    "commons:21997572",
+    "commons:30859887",
+    "commons:36256271",
+    "commons:60880158",
+    "commons:84468907",
+    "commons:84755679",
+    "pixabay:135765",
+    "pixabay:197897",
+    "pixabay:201308",
+    "pixabay:378038"
   ],
   "config": {
     "gemini": true,
