@@ -1,28 +1,11 @@
 {
-  "fila": [
-    {
-      "tipo": "novo",
-      "horario": "2026-12-07T23:00-03:00"
-    }
-  ],
+  "fila": [],
   "falhas": {
-    "data": "2026-12-06",
+    "data": "2026-12-07",
     "n": 1,
-    "quando": "2026-12-06T08:05:32-03:00"
+    "quando": "2026-12-07T09:28:25-03:00"
   },
   "clipes_usados": [
-    "pixabay:10339",
-    "pixabay:109277",
-    "pixabay:119242",
-    "pixabay:157134",
-    "pixabay:173348",
-    "pixabay:216067",
-    "pixabay:220161",
-    "pixabay:22070",
-    "pixabay:34826",
-    "pixabay:42126",
-    "pixabay:84005",
-    "pixabay:92840",
     "commons:101279127",
     "commons:114157469",
     "commons:134640356",
@@ -610,7 +593,19 @@
     "pixabay:184734",
     "pixabay:185096",
     "pixabay:198488",
-    "pixabay:237366"
+    "pixabay:237366",
+    "commons:154090",
+    "commons:18982688",
+    "commons:32212566",
+    "commons:39556129",
+    "commons:62848716",
+    "commons:76000228",
+    "commons:97229162",
+    "pixabay:143419",
+    "pixabay:230248",
+    "pixabay:277116",
+    "pixabay:353204",
+    "pixabay:360545"
   ],
   "config": {
     "gemini": true,
@@ -645,8 +640,8 @@
     "gemini-3.8-flash": "2026-12-06"
   },
   "ultima_falha": {
-    "estacao": "2 Roteiro",
-    "quando": "2026-12-06T08:05:32-03:00",
+    "estacao": "8 Agenda",
+    "quando": "2026-12-07T09:28:25-03:00",
     "tipo": "novo"
   }
 }
