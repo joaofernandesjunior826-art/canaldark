@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-08T16:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-08T17:30-03:00"
     },
     {
@@ -211,26 +207,46 @@
     {
       "tipo": "novo",
       "horario": "2026-12-11T23:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T06:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T08:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T09:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T11:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-12T16:00-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "n": 1,
-    "quando": "2026-12-11T07:29:19-03:00"
+    "quando": "2026-12-12T01:25:22-03:00"
   },
   "clipes_usados": [
-    "commons:44368008",
-    "commons:63029630",
-    "commons:63243093",
-    "commons:84645469",
-    "commons:84645553",
-    "commons:85001574",
-    "commons:99166994",
-    "pixabay:127672",
-    "pixabay:160767",
-    "pixabay:45150",
-    "pixabay:4952",
-    "pixabay:65993",
     "commons:101895274",
     "commons:24363005",
     "commons:81090266",
@@ -818,7 +834,19 @@
     "pixabay:306154",
     "pixabay:310874",
     "pixabay:67495",
-    "pixabay:84973"
+    "pixabay:84973",
+    "commons:119100240",
+    "commons:3916621",
+    "pixabay:138891",
+    "pixabay:148100",
+    "pixabay:204968",
+    "pixabay:206294",
+    "pixabay:239514",
+    "pixabay:298105",
+    "pixabay:3741",
+    "pixabay:61277",
+    "pixabay:61941",
+    "pixabay:90998"
   ],
   "config": {
     "gemini": true,
@@ -854,7 +882,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-11T07:29:19-03:00",
+    "quando": "2026-12-12T01:25:22-03:00",
     "tipo": "novo"
   }
 }
