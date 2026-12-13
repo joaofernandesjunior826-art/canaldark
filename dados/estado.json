@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-08T18:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-08T19:30-03:00"
     },
     {
@@ -271,26 +267,58 @@
     {
       "tipo": "novo",
       "horario": "2026-12-13T08:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T09:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T11:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T19:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T20:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T21:15-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-12",
-    "n": 2,
-    "quando": "2026-12-12T16:59:40-03:00"
+    "data": "2026-12-13",
+    "n": 1,
+    "quando": "2026-12-13T05:49:22-03:00"
   },
   "clipes_usados": [
-    "commons:15416057",
-    "commons:46359432",
-    "commons:84748330",
-    "commons:84748338",
-    "commons:85882526",
-    "pixabay:12689",
-    "pixabay:128663",
-    "pixabay:129350",
-    "pixabay:215858",
-    "pixabay:218791",
-    "pixabay:38125",
-    "pixabay:88683",
     "commons:13244733",
     "commons:172928616",
     "commons:26449865",
@@ -878,7 +906,19 @@
     "pixabay:28544",
     "pixabay:37750",
     "pixabay:88207",
-    "pixabay:94823"
+    "pixabay:94823",
+    "commons:16007285",
+    "commons:54133248",
+    "commons:62549812",
+    "pixabay:111508",
+    "pixabay:137512",
+    "pixabay:1636",
+    "pixabay:172667",
+    "pixabay:236234",
+    "pixabay:253423",
+    "pixabay:63918",
+    "pixabay:76621",
+    "pixabay:8437"
   ],
   "config": {
     "gemini": true,
@@ -914,7 +954,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-12T16:59:40-03:00",
+    "quando": "2026-12-13T05:49:22-03:00",
     "tipo": "novo"
   }
 }
