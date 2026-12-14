@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-08T19:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-08T20:30-03:00"
     },
     {
@@ -311,26 +307,42 @@
     {
       "tipo": "novo",
       "horario": "2026-12-13T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-13T23:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T06:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T08:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T09:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T11:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T13:00-03:00"
     }
   ],
   "falhas": {
     "data": "2026-12-13",
-    "n": 1,
-    "quando": "2026-12-13T05:49:22-03:00"
+    "n": 2,
+    "quando": "2026-12-13T22:13:19-03:00"
   },
   "clipes_usados": [
-    "commons:13244733",
-    "commons:172928616",
-    "commons:26449865",
-    "commons:57671109",
-    "commons:66322060",
-    "commons:6959066",
-    "commons:86339123",
-    "pixabay:231700",
-    "pixabay:27197",
-    "pixabay:275593",
-    "pixabay:284557",
-    "pixabay:314237",
     "commons:164673303",
     "pixabay:10480",
     "pixabay:140571",
@@ -918,7 +930,19 @@
     "pixabay:253423",
     "pixabay:63918",
     "pixabay:76621",
-    "pixabay:8437"
+    "pixabay:8437",
+    "commons:175009382",
+    "pixabay:11051",
+    "pixabay:1106",
+    "pixabay:110685",
+    "pixabay:126815",
+    "pixabay:127428",
+    "pixabay:204199",
+    "pixabay:289855",
+    "pixabay:359377",
+    "pixabay:388064",
+    "pixabay:47213",
+    "pixabay:7954"
   ],
   "config": {
     "gemini": true,
@@ -954,7 +978,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-13T05:49:22-03:00",
+    "quando": "2026-12-13T22:13:19-03:00",
     "tipo": "novo"
   }
 }
