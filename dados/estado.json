@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-08T20:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-08T21:15-03:00"
     },
     {
@@ -335,26 +331,50 @@
     {
       "tipo": "novo",
       "horario": "2026-12-14T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T19:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T20:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T22:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-14T23:00-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-13",
-    "n": 2,
-    "quando": "2026-12-13T22:13:19-03:00"
+    "data": "2026-12-14",
+    "n": 1,
+    "quando": "2026-12-14T12:57:46-03:00"
   },
   "clipes_usados": [
-    "commons:164673303",
-    "pixabay:10480",
-    "pixabay:140571",
-    "pixabay:153976",
-    "pixabay:15597",
-    "pixabay:23258",
-    "pixabay:38461",
-    "pixabay:4006",
-    "pixabay:41454",
-    "pixabay:6387",
-    "pixabay:7360",
-    "pixabay:92842",
     "commons:19088900",
     "commons:21886047",
     "commons:27216012",
@@ -942,7 +962,19 @@
     "pixabay:359377",
     "pixabay:388064",
     "pixabay:47213",
-    "pixabay:7954"
+    "pixabay:7954",
+    "commons:21485",
+    "pixabay:1028",
+    "pixabay:126910",
+    "pixabay:138500",
+    "pixabay:1650",
+    "pixabay:174150",
+    "pixabay:198299",
+    "pixabay:205637",
+    "pixabay:214949",
+    "pixabay:221180",
+    "pixabay:27230",
+    "pixabay:32248"
   ],
   "config": {
     "gemini": true,
@@ -978,7 +1010,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-13T22:13:19-03:00",
+    "quando": "2026-12-14T12:57:46-03:00",
     "tipo": "novo"
   }
 }
