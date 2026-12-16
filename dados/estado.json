@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-08T22:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-08T23:00-03:00"
     },
     {
@@ -411,26 +407,58 @@
     {
       "tipo": "novo",
       "horario": "2026-12-15T23:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T06:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T08:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T09:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T11:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-16T19:30-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "n": 1,
-    "quando": "2026-12-15T09:55:45-03:00"
+    "quando": "2026-12-16T03:45:55-03:00"
   },
   "clipes_usados": [
-    "commons:19088900",
-    "commons:21886047",
-    "commons:27216012",
-    "commons:57384537",
-    "commons:91950805",
-    "commons:96857529",
-    "commons:97530996",
-    "pixabay:242803",
-    "pixabay:348904",
-    "pixabay:6350",
-    "pixabay:70872",
-    "pixabay:94001",
     "commons:15407240",
     "commons:165484834",
     "commons:49970852",
@@ -1018,7 +1046,19 @@
     "pixabay:214949",
     "pixabay:221180",
     "pixabay:27230",
-    "pixabay:32248"
+    "pixabay:32248",
+    "pixabay:129251",
+    "pixabay:148594",
+    "pixabay:158108",
+    "pixabay:244379",
+    "pixabay:30335",
+    "pixabay:304019",
+    "pixabay:3139",
+    "pixabay:31838",
+    "pixabay:326081",
+    "pixabay:39120",
+    "pixabay:51132",
+    "pixabay:70579"
   ],
   "config": {
     "gemini": true,
@@ -1053,8 +1093,8 @@
     "gemini-3.8-flash": "2026-12-06"
   },
   "ultima_falha": {
-    "estacao": "2 Roteiro",
-    "quando": "2026-12-15T09:55:45-03:00",
+    "estacao": "8 Agenda",
+    "quando": "2026-12-16T03:45:55-03:00",
     "tipo": "novo"
   }
 }
