@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-09T14:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-09T16:00-03:00"
     },
     {
@@ -527,26 +523,42 @@
     {
       "tipo": "novo",
       "horario": "2026-12-18T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T19:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T20:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-18T22:00-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-17",
-    "n": 5,
-    "quando": "2026-12-17T23:37:17-03:00"
+    "data": "2026-12-18",
+    "n": 1,
+    "quando": "2026-12-18T06:55:03-03:00"
   },
   "clipes_usados": [
-    "commons:10852500",
-    "commons:133458954",
-    "commons:148134",
-    "commons:148135",
-    "commons:148136",
-    "commons:2189394",
-    "commons:21994605",
-    "commons:7019070",
-    "pixabay:123981",
-    "pixabay:213423",
-    "pixabay:239610",
-    "pixabay:345445",
     "commons:5483388",
     "commons:84755098",
     "pixabay:11721",
@@ -1134,7 +1146,19 @@
     "pixabay:26650",
     "pixabay:277042",
     "pixabay:365982",
-    "pixabay:51841"
+    "pixabay:51841",
+    "pixabay:112569",
+    "pixabay:12779",
+    "pixabay:128424",
+    "pixabay:135669",
+    "pixabay:159659",
+    "pixabay:219323",
+    "pixabay:223073",
+    "pixabay:240108",
+    "pixabay:35241",
+    "pixabay:37417",
+    "pixabay:73847",
+    "pixabay:90"
   ],
   "config": {
     "gemini": true,
@@ -1170,7 +1194,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-17T23:37:17-03:00",
+    "quando": "2026-12-18T06:55:03-03:00",
     "tipo": "novo"
   }
 }
