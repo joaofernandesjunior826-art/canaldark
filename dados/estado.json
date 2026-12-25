@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-11T12:00-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-11T13:00-03:00"
     },
     {
@@ -827,26 +823,38 @@
     {
       "tipo": "novo",
       "horario": "2026-12-25T12:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T13:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-25T19:30-03:00"
     }
   ],
   "falhas": {
-    "data": "2026-12-24",
-    "n": 4,
-    "quando": "2026-12-24T20:41:21-03:00"
+    "data": "2026-12-25",
+    "n": 1,
+    "quando": "2026-12-25T03:35:36-03:00"
   },
   "clipes_usados": [
-    "commons:28955542",
-    "commons:4733652",
-    "commons:986056",
-    "pixabay:131615",
-    "pixabay:151297",
-    "pixabay:152292",
-    "pixabay:187612",
-    "pixabay:197564",
-    "pixabay:205519",
-    "pixabay:223459",
-    "pixabay:345244",
-    "pixabay:7093",
     "commons:15394020",
     "commons:183806317",
     "commons:199505554",
@@ -1434,7 +1442,19 @@
     "pixabay:39767",
     "pixabay:4071",
     "pixabay:70610",
-    "pixabay:90294"
+    "pixabay:90294",
+    "pixabay:135736",
+    "pixabay:142711",
+    "pixabay:181376",
+    "pixabay:203681",
+    "pixabay:204604",
+    "pixabay:226572",
+    "pixabay:228649",
+    "pixabay:267960",
+    "pixabay:3614",
+    "pixabay:363512",
+    "pixabay:379716",
+    "pixabay:382639"
   ],
   "config": {
     "gemini": true,
@@ -1470,7 +1490,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2026-12-24T20:41:21-03:00",
+    "quando": "2026-12-25T03:35:36-03:00",
     "tipo": "novo"
   }
 }
