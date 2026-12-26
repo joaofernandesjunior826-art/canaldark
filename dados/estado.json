@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-11T18:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-11T19:30-03:00"
     },
     {
@@ -899,12 +895,20 @@
     {
       "tipo": "novo",
       "horario": "2026-12-26T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-26T22:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2026-12-26T23:00-03:00"
     }
   ],
   "falhas": {
     "data": "2026-12-26",
-    "n": 1,
-    "quando": "2026-12-26T05:53:43-03:00"
+    "n": 2,
+    "quando": "2026-12-26T12:50:43-03:00"
   },
   "clipes_usados": [
     "commons:25896576",
@@ -1541,8 +1545,8 @@
     "gemini-3.8-flash": "2026-12-06"
   },
   "ultima_falha": {
-    "estacao": "8 Agenda",
-    "quando": "2026-12-26T05:53:43-03:00",
+    "estacao": "2 Roteiro",
+    "quando": "2026-12-26T12:50:43-03:00",
     "tipo": "novo"
   }
 }
