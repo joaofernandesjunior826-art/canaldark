@@ -2,10 +2,6 @@
   "fila": [
     {
       "tipo": "novo",
-      "horario": "2026-12-13T06:30-03:00"
-    },
-    {
-      "tipo": "novo",
       "horario": "2026-12-13T08:00-03:00"
     },
     {
@@ -1151,26 +1147,46 @@
     {
       "tipo": "novo",
       "horario": "2027-01-01T14:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T16:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T17:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T18:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T19:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T20:30-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T21:15-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T22:00-03:00"
+    },
+    {
+      "tipo": "novo",
+      "horario": "2027-01-01T23:00-03:00"
     }
   ],
   "falhas": {
     "data": "2027-01-01",
-    "n": 1,
-    "quando": "2027-01-01T00:00:44-03:00"
+    "n": 2,
+    "quando": "2027-01-01T08:34:43-03:00"
   },
   "clipes_usados": [
-    "pixabay:1112",
-    "pixabay:128158",
-    "pixabay:128271",
-    "pixabay:172813",
-    "pixabay:172942",
-    "pixabay:204565",
-    "pixabay:241802",
-    "pixabay:267",
-    "pixabay:284566",
-    "pixabay:284657",
-    "pixabay:3834",
-    "pixabay:44236",
     "pixabay:135138",
     "pixabay:141865",
     "pixabay:1694",
@@ -1758,7 +1774,19 @@
     "pixabay:41820",
     "pixabay:4878",
     "pixabay:86981",
-    "pixabay:95119"
+    "pixabay:95119",
+    "commons:66363373",
+    "commons:90355494",
+    "pixabay:1383",
+    "pixabay:21531",
+    "pixabay:26771",
+    "pixabay:33241",
+    "pixabay:358555",
+    "pixabay:360527",
+    "pixabay:363823",
+    "pixabay:38125",
+    "pixabay:44096",
+    "pixabay:58811"
   ],
   "config": {
     "gemini": true,
@@ -1794,7 +1822,7 @@
   },
   "ultima_falha": {
     "estacao": "8 Agenda",
-    "quando": "2027-01-01T00:00:44-03:00",
+    "quando": "2027-01-01T08:34:43-03:00",
     "tipo": "novo"
   }
 }
